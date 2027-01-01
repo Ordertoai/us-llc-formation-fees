@@ -7,7 +7,7 @@ from each state's Secretary of State website + IRS guidance. Released under
 ## Coverage
 
 51 jurisdictions (50 states + DC where data is available).
-Last verified: **2026-10-01**.
+Last verified: **2027-01-01**.
 
 ## Schema
 
@@ -39,7 +39,7 @@ Last verified: **2026-10-01**.
 
 Per CC-BY-4.0, attribution is required when reusing the data:
 
-> Baidi, A. (2026). *2026 LLC Formation Cost Dataset*.
+> Baidi, A. (2027). *2026 LLC Formation Cost Dataset*.
 > llcformationcost.com. Available at https://github.com/Ordertoai/us-llc-formation-fees.
 > Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
